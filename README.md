@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there
 
-<!--
-**pedroandretta01/pedroandretta01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# About me
+- 🎓 IT Technician graduated from IFPR
+- 🌱 Currently studying Java.
+- 💻 Interested in full stack development
+- 🚀 Building projects to improve my skills
+- 📍 Brazil
 
-Here are some ideas to get you started:
+- 📫 How to reach me: www.linkedin.com/in/pedro-augusto-andretta-0944a7276
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
